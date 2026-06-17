@@ -1,0 +1,1 @@
+# smart-coach-magician-weather
